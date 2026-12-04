@@ -108,14 +108,38 @@ body{
 }
 
 .hero-title{
-    font-size: clamp(2.5rem, 6w, 4.5rem);
-    font-weight: 800;
+    font-size: clamp(2.5rem, 3w, 4.5rem);
+    font-weight: bold;
     line-height: 1.1;
     margin-bottom: 4rem;
     background: linear-gradient(135deg, darkgreen 0%, #fd7e20 100%);
     -webkit-background-clip: text;
     -webkit-text-fill-color: transparent;
     background-clip: text;
+    transition: all 0.3s ease-in-out;
+    animation: playing 1s infinite;
+}
+
+.hero-title span{
+  display: block;
+}
+
+.span1{
+  margin-bottom: 20px;
+}
+
+@keyframes playing{
+  0%{
+    transform: translateY(0);
+  }
+
+  50%{
+    transform: translateY(-8px);
+  }
+
+  100%{
+    transform: translateY(0);
+  }
 }
 
 
@@ -124,7 +148,7 @@ body{
     gap: 1.5rem;
     justify-content: center;
     flex-wrap: wrap;
-    margin-bottom: 3    rem;
+    margin-bottom: 3rem;
 }
 
 .btn{
@@ -135,7 +159,6 @@ body{
     text-decoration: none;
     border-radius: 8px;
     transition: all 0.3s ease;
-    margin-bottom: 3rem;
 }
 
 .btn-primary{
@@ -208,23 +231,24 @@ body{
 
 
 /*Photo Section*/
-
-.photo-section{
+.photo-section {
   background-color: #0b0b16;
+  padding-bottom: 5rem;
 }
 
-.img-photo  {
+.img-photo {
   display: block;
-  margin: 0 auto;
   width: 40%;
-  height: 40%;
-  margin-top: 5rem;
+  aspect-ratio: 1080 / 1730;   
+  object-fit: cover;
+  object-position: top;
+  margin: 5rem auto 0;
   border-radius: 12px;
   box-shadow: 0 10px 40px rgba(200, 90, 0, 1);
-  transition: transform 0.7s ease;  
+  transition: transform 0.7s ease;
 }
 
-.img-photo:hover{
+.img-photo:hover {
   transform: translateY(-8px);
 }
 
@@ -243,6 +267,10 @@ body{
     border-radius: 12px;
     overflow: visible;
     box-shadow: 0 10px 40px rgba(200, 90, 0, 1);
+}
+
+.video-wrapper-five{
+    margin-top: -100px;
 }
 
 .video-wrapper-four {
@@ -306,7 +334,7 @@ body{
 /*About Section*/
 
 .about-section{
-    background-color: #050510;
+    background-color: #0b0b16;
 }
 
 .about-grid{
@@ -384,8 +412,8 @@ body{
 
 /*Testimonials Section*/
 .testimonials-section{
-    background-color: #0b0b16;
-    height: 700px;
+    background-color: #050510;
+    height: 1100px;
 }
 
 
